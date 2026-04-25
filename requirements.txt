@@ -1,0 +1,8 @@
+yfinance
+datetime
+time
+matplotlib.pyplot
+sys
+os
+requests
+unittest.mock
